@@ -181,8 +181,8 @@ function App() {
 
       <a
         className="mobile-platform-button"
-        href="/downloads/Reality-Academy-Android.apk"
-        download="Reality-Academy-Android.apk"
+        href="https://github.com/AthithyenVaratharajan/ai-engineering-portfolio/releases/download/v1.0.0/Reality-Academy-Android.apk"
+        
       >
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path
